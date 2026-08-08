@@ -1,0 +1,462 @@
+[ Name: loader.exe]
+[ Everything String: 13324288 bytes  ]
+[ SHA-1: 70fb2b3faaec235fd446b94b70cacdc7a4db3bc0 ]
+[ SHA-256: 1bf9a283d2ad932b386b5a4216e31ba950c69d9441c6d4c11abec9d1ed2bb417 ]
+[ MD5: b506f52cc24283088e5a13eb485c5b9d ]
+[ DPS:!2026/03/07:13:47:14! ]
+[ PcaSVC: 0x164d000  ]
+[ DNS: keyauth.win ]
+[ LSASS: keyauth.win ]
+
+
+
+[ Name: famasxyz.exe ]
+[ Everything String: size:25722880 ]
+[SHA-1: 73f2766ff4c35dadc082036d2dd2b22cae0c5b44 ]
+[ SHA-256: 02af07c789149862cd6b51b837cf567ca7fe0e2e820b03a158ca810651430e09 ]
+[ MD5: 8271d12753042e79b842c0da08b86283 ]
+[ DPS: !2026/02/09:19:34:27! ]
+[ PcaSVC: 0x20f2000 ]
+[ DNS: ---]
+[ LSASS: ---]
+
+
+[ Name: synex.exe ]
+[ Everything String: size:16568832 ]
+[ SHA-1: c8a3b3340b301c27d2766f60bc706e961862611d ]
+[ SHA-256: f4ebbeec9ded2281b44c62fd97dcd809084944bd4d59106b255c48677479a289 ]
+[ MD5: d1f5858ef404048632396f3c6377d6b9 ]
+[ DPS: !2026/02/03:16:51:14! ]
+[ PcaSVC: 0x1c1f000 ]
+[ DNS: ---]
+[ LSASS: ---]
+
+
+
+[ Name: loader.exe ]
+[ Everything String: size:1691443 ]
+[ SHA-1: 7aa59d606d41d01f1035dfc9fb057f1859d150f7 ]
+[ SHA-256: f86f638ab81409a8fc4798bd8a025ddd2196dc6ec231d3b7f86b916e76996f00 ]
+[ MD5: 3aad217ebea2be75ba99ef28347a396b ]
+[ DPS: !2025/06/27:15:17:06! ]
+[ PcaSVC: 0x1ed0000 ]
+[ DNS: api.keyser-dashboard.com]
+[ LSASS: api.keyser-dashboard.com]
+[ FIVEM PROCESS: api.keyser-dashboard.com]
+
+
+
+[ Name: uqfAGJFtTQPazFY.exe ]
+[ Everything String: size:16596992  ]
+[ SHA-1: edaa5dfe22d07cb86b998d984bda84857753d99c ]
+[ SHA-256: 7f0a623a3fc7d3c8c72e726e4d2d670680a08df5ab4842d3f00aececbf4b8a4d  ]
+[ MD5: 3180ce28de0c8556da346776c84962b6  ]
+[ DPS: !2026/01/15:09:43:11! ]
+[ PcaSVC: 0x33b240 ]
+​[ DNS: vps-d2651d06.vps.ovh.net ]
+[ LSASS: --- ]
+[ FIVEM PROCESS: vps-d2651d06.vps.ovh.net]
+
+
+[ Name: lemon.exe ]
+[ Size: 27938605 bytes ]
+[ SHA-1: cdcb51288fb44d2a2365a0b201cffe072286519e]
+[ SHA-256: 67d49298255a2a1bd44cbcea4d6a7fa99ae9f08459e613bb7db3122fb355b4f9 ]
+[ MD5: 696b84dad66424ff8c92a6fd0a34481b ]
+[ DPS: !2025/04/17:14:46:56! ]
+[ PcaSVC: 0x3bbd000 ]
+[ DNS: api.susano.re ]
+[ LSASS: api.susano.re ]
+[ FIVEM PROCESS: api.susano.re]
+
+
+[ Name: space.exe ]
+[ Everything String: size:3318784  ]
+[ SHA-1: 561408a552c907ce66a51852c7f17a929cfe582a ]
+[ SHA-256: e6448272a5fb1461af07b2ff1fef722ccd8c352b230ee4bc25dcf76d89b75b59 ]
+[ MD5: c2bfb4283c2b5fa55e793fdabdcac278 ]
+[ DPS: !2025/12/30:08:57:48 ]
+[ PcaSVC: 0x2531000 ]
+​[ DNS: ipinfo.io, r12.c.lencr.org ]
+[ LSASS: ipinfo.io, r12.c.lencr.org ]
+[ FIVEM PROCESS: ---]
+
+
+[ Name: client.exe ]
+[ Everything String: size:3343872  ]
+[ SHA-1: f2a2f803636ce78560021fb8f2355ae4c7f99a20 ]
+[ SHA-256: 44d6a5ca857a50217e35110b019dae4972264e940d5a29b890773ead41c48338 ]
+[ MD5: 0cc88c727d68fb2eeffa30dfb11d0179 ]
+[ DPS: !2025/09/14:12:46:48! ]
+[ PcaSVC: 0x337000 ]
+​[ DNS: Keyauth.win ]
+[ LSASS: Keyauth.win ]
+[ FIVEM PROCESS: Keyauth.win]
+
+
+
+[ Name: taskthow.exe ]
+[ Everything String: size:7434240 ]
+[ SHA-1: fdaf1a8441f50f05f5174147ee47f1094fc6c2ef ]
+[ SHA-256: e0669f468852c41db8d60323777b3226fcaf3ac64b9d07e35955de834ab2d2a0 ]
+[ MD5: 1935197a8b7a8b6bccb48eb9da254cd5 ]
+[ DPS: !2025/03/15:14:38:02! ]
+[ PcaSVC: 0xf19000  ]
+[ DNS: api.tzproject.com ]
+[ LSASS: tzproject.com/api.tzproject.com ]
+[ FIVEM PROCESS: api.tzproject.com ]
+
+[ Name: pVGAf.exe ]
+[ Everything String: size:17253888 ]
+[ SHA-1: 7a067b50c6cf13df57bba147e643f6c0522d2e2a ]
+[ SHA-256: df8c9d0e7f2a8487bb3b7a2df652fdd4dffa441e7b29de741e3b192574330424 ]
+[ MD5: 6d742aba962e73a5da5b340ba6b620b7 ]
+[ DPS: !2025/06/12:18:30:59! ]
+[ PcaSVC: 0x107b000 ]
+[ DNS: nfcheats.com]
+[ LSASS: nfcheats.com]
+[ FIVEM PROCESS: nfcheats.com]
+
+
+
+[ Name: chrome.exe ]
+[ Everything String: size:5505024 ]
+[ SHA-1: a207f61c1affb9fe2cdbc10a97b12278c5632719 ]
+[ SHA-256: f434bad743194cf3a12ea85a4b81cb92c711a021e3193ed5cc0b18851657fd38]
+[ MD5: b14199b7917f2b34868fddb585801474 ]
+[ DPS: !2024/08/08:10:35:27! ]
+[ PcaSVC: 0x944000 ]
+[ LSASS: api.tzproject.com/tzproject.com ]
+[ DNS: api.tzproject.com/tzproject.com ]
+[ FIVEM PROCESS: api.tzproject.com ]
+
+
+[ Name:launcher.exe ]
+[ SHA-1: 41e1c2b78a2b548364553332b15463b3780f09c3 ]
+[ SHA-256: 2bb8c7ac10a1000a2e40312ff78ec22097a0f2a8182ee17464e2751f3dcff554 ]
+[ MD5: 1616e35dab3b7a5b48767096a7442abd ]
+[ DPS: !2023/08/19:01:04:31! ]
+[ PcaSVC: 0x1ad8000 ]
+[ Everything String: size:12385280 ]
+[ DNS: 131.196.198.0-24.bbhost.com.br ]
+[ Lsass: clears itself ]
+[ Fivem Process: 131.196.198]
+DLL
+[ Name: random name only random numbers ]
+[ PATH / LOCATION: C:\Windows\System32 ]
+
+
+
+
+
+[ Name: Blazing_Pack_Event.exe ]
+[ Size: 8746496 bytes ]
+[ SHA-1: c3c1298598936d282e106488afaff6afb963df38 ]
+[ SHA-256: 9c4009bc08be255398fee8b2820cf5ca15b9a2a9e287ba2def0db02948f4b754 ]
+[ MD5: 3dd37e6bdf628a949c388edf40e9022f ]
+[ DPS: !2025/08/11:04:25:00! ]
+[ PcaSVC: 0x876000 ]
+[ DNS: ambani.dev ]
+[ LSASS: ambani.dev ]
+[ FIVEM PROCESS: --- ]
+
+
+
+[ Name: bYS1q0Zo1nWH.exe ]
+[ Everything String: size:1425408  ]
+[ SHA-1: 1699b594612cb29084c10117dc17762ee94c2f78 ]
+[ SHA-256: d16f4df6d0a0b0993748bd01ffd6f4ef8bdf1a57399f4310583986b9fbf0be40e ]
+[ MD5: 7d1ce0513da2c252d5ac8b30e475abff ]
+[ DPS: !2023/03/11:14:46:52!0! ]
+[ PcaSVC: 0xbh3572  ]
+​[ DNS: --- ]
+[ LSASS: --- ]
+
+
+
+
+
+[ Name: ts3client_win64.exe ]
+[ Everything String: size:2757120 ]
+[ SHA-1: 64ef7eb553fcb09b0a558705b2155b81fa7a8a27 ]
+[ SHA-256: f4ddc947eb5a2471aba8a2a2ae86c7654ed872fbc695ac09d771c6e993e05118]
+[ SHA-512: b06065faf1720bcee91f456be51d64f42ffaa65506d347da9995a27bbdeca2f9ee5b127a59989a53b0e72601bbdea9f45c01658cc813a480e1e769dc2e58ca24 ]
+[ MD5: 63a78e96a552c72fd3813582ed2dca89 ]
+[ DPS: !2025/03/19:17:36:07!0! ]
+[ PcaSVC: 0x2ac000 ]
+[ BROWSER: skript.gg (Checks if the person has been on the cheats page, but not in their dashboard)]
+[ EXPLORER: ts3client_win64.exe/.dll ]
+[ DNS: skript.gg ]
+[ LSASS: skript.gg ]
+SKRIPT BASIC CREATES ts3client_win64.dll ON THE DESKTOP. IF YOU DON'T SEE IT THEN CHECK IT IN JOURNALTRACE
+DLL:
+[ Name ts3client_win64.dll ]
+[PATH LOCATION: desktop]
+CRAFTING FOLDER IN %TEMP% WITH .EXE
+[FOLDER NAME: Rar$EX..... random letters]
+[PATH LOCATION]: 
+C:\Users\user\AppData\Local\Temp\
+
+
+
+[ Name: Setup.exe ]
+[ Everything String: 256512 bytes ]
+[ SHA-1: f2aedf8adab8911513a646ce88d086d4677d3212 ]
+[ SHA-256: 1377ca7c5be1bdd941b48d0b87e40e5cb3e358ec48b013fbc83d9759d40488b2 ]
+[ MD5: ffd4ed4d3d221c62c204e3ec595e83b4 ]
+[ DPS: !2025/07/30:15:16:00! ]
+[ PcaSVC:0x45000 ]
+[ DNS: cdn-185-199-110-133.github.com ]
+[ LSASS: raw.githubusercontent.com ]
+[ Fivem Process: --- ]
+
+
+
+
+
+[ Name: Five Ex.exe ]
+[ Size: 325120 bytes ]
+[ SHA-1: e5258e60d5af5b1b5d0fc07dd9ff0691c0751282]
+[ SHA-256: 3ab5cd05567a3804070a2da87813bc1cc59577fd8509a3ab00a1691377317c2d ]
+[ MD5: fda9e0ff055f73abe7fd440cf3e76c59 ]
+[ DPS: !2025/04/01:05:34:21! ]
+[ PcaSVC: 0x54000 ]
+[ DNS: fluxauth.com ]
+[ LSASS: --- ]
+[ FIVEM PROCESS: ---]
+
+
+
+
+[ Name: spotify.exe ]
+[ Everything String: size:30208 ]
+[ SHA-1: 9c138f03bde9eded7cfc2f5b19a29cf1ed660afc ]
+[ SHA-256: 34285a7753a062d672311ce575a1606e1b9b5c8842a0520de027997124fc63c6 ]
+[ MD5: 00b261531dd0e7df7ebf2db38be3b2a6 ]
+[ DPS: !2024/09/24:18:35:16! ]
+[ PcaSVC: 0xd000 ]
+[DNS: keyauth.win]
+[LSASS: keyauth.win]
+
+
+
+[ Name: Loader_3.1.7.exe ]
+[ Everything String: size:37765120 ]
+[ SHA-1: a8134eabd10dcbaa089556d8f71c88a43c18a7e4 ]
+[ SHA-256: b19c5911bfa50403c49bddbc561109d1103693031a305f100bd6d7d1e275a6d9 ]
+[ MD5: a0461fa043810ab224b99b388d1b3748 ]
+[ DNS:  tiagomodzhost.win  ]
+[ LSASS:  tiagomodzhost.win ]
+[ FIVEM PROCESS: tiagomodzhost.win  ]
+
+
+
+
+[ Name: wrom.exe ]
+[ Everything String: size:16975360 ]
+[ SHA-1: 76a6ec8b0342d1d26973e271e3b83333aa635296 ]
+[ SHA-256: d16b884f980b9fc0d4e631a41e5e25ea36849b54150966d7f4baae0eß4a333 ]
+[ MD5: 4985367997a63591bd13b5dad16c9be3 ]
+[ DPS: !2025/08/03:22:31:33!0! ]
+[ PcaSVC: 0x2152000 ]
+[ DNS: gm07-dc04.ouiherberg.com]
+[ LSASS: ---]
+[ FIVEM PROCESS: gm07-dc04.ouiheberg.com]
+
+
+
+
+[ Name: build_1.exe ]
+[ Everything String:  20040280bytes ]
+[ SHA-1: 2a021c266590215f9bf30b928f3bb7f67c46f61d]
+[ SHA-256: bd0a0c77a38bbf4f5ca0315e0887b46ffec9d4eae358d2b93596a356e5abcdf4 ]
+[ MD5: 1bb45dc9d2fa738c897df21840140c55 ]
+[ DPS: !2025/07/16:12:27:43! ]
+[ PcaSVC: 0x2458000 ]
+[ DNS: vps-b7a11d64.vps.ovh.net ]
+[ LSASS: - ]
+[ FIVEM PROCESS: FIVEM ]
+[ CTFMON: vps-b7a11d64.vps.ovh.net ]
+
+
+
+[ Name: hugeperhapswashroad.exe ]
+[ Everything String: 16466944 bytes ]
+[ SHA-1: a0474d116f0babcbfc845d54d25712a92f4a079c ]
+[ SHA-256: 0f4894d76129d16cd28667351f0fedea1d763f23d2f24089d44bc8cd040a9ae3 ]
+[ MD5: 35ae72b31720a487ea42bedd5e8f5252 ]
+[ DPS: !2025/07/17:17:02:33! ]
+[ PcaSVC:0x2531000 ]
+[ DNS: falcon.redengine.eu ]
+[ LSASS: --- ]
+[ Fivem Process: --- ]
+
+
+
+
+
+[ Name: loader_prod.exe ]
+[ Everything String: size:29796864 ]
+[ SHA-1: 2f60e2956284937d7b36ff7c928ea123accb391c ]
+[ SHA-256: 6b83fa4b03fb780b0e808b3dd5314fbfd55ea50389fe0343302ba2f0f0d146b1 ]
+[ MD5: 45aea7daf40dccd745cf145198293c51 ]
+[ DPS: !2024/11/22:16:13:03! ]
+[ PcaSVC: 0x3512000 ]
+MAIN DNS:
+[ DNS: ec2-3-235-182-75.compute-1.amazonaws.com]
+VARIABLES DNS:
+[ DNS 1: ec2-3-235-182-71.compute-1.amazonaws.com]
+[ DNS 2: ec2-3-235-182-72.compute-1.amazonaws.com]
+[ DNS 3: ec2-3-235-182-74.compute-1.amazonaws.com]
+[ DNS 4: ec2-3-235-182-76.compute-1.amazonaws.com]
+[ LSASS: ---]
+
+
+
+
+
+
+[ Name: updated.exe ]
+[ Everything String: size:8291840 ]
+[ SHA-1: a8c34a1c4974478225a4370f51ea975fd30ab4ec ]
+[ SHA-256: b421fab6652baa707329981f268a0e2c1c2e16550c113aa87d8227a848ee9d64 ]
+[ MD5: 5a5ccb8dd06e456a377f22b48c0298f7 ]
+[ DPS: !2025/04/07:18:14:32! ]
+[ PcaSVC: 0xd47000 ]
+​[ DNS: api.hxsoftwares.com ]
+[ LSASS: api.hxsoftwares.com/hxsoftwares ]
+[ FIVEM PROCESS: api.hxsoftwares.com/hxsoftwares ]
+
+
+
+
+
+
+[ Name: FP1754707396174.dll ]
+[ Everything String: size:10455306 ]
+[ SHA-1: f8eed9d54d4e5886e8cc94b4f95ba48a3933c0f2 ]
+[ SHA-256: 575b5b3c0b07e4901b58ca84e0c78613d756753b7615371c5cc3d9262f8c4ede ]
+[ MD5: 7d1ce0513da2c252d5ac8b30e475abff ]
+[ DPS: !2025/08/03:17:18:41! ]
+[ PcaSVC: 0xae7000 ]
+​[ DNS: diagnostic.xtransformation.space ]
+[ LSASS: diagnostic.xtransformation.space ]
+[ FIVEM PROCESS: diagnostic.xtransformation.space ]
+
+
+
+
+[ Name: Yb6ul.exe ]
+[ Everything String: size:70235664 ]
+[ SHA-1: 3072884aecd66a2ea8a7835e4ca9457da16da0a5 ]
+[ SHA-256: e50590e662a9758f8c2e51f71ef5a2d23d868bf4ba230a7e86b7d23f5f79734c ]
+[ MD5: 56196210a0dbcd24f96c67a0199139b9 ]
+[ DPS: !2025/01/05:21:21:30! ]
+[ PcaSVC: 0x4304000 ]
+[ DNS: machocheats.com]
+[ LSASS: machocheats.com]
+[ Fivem Process: machocheats.com]
+
+
+
+
+[ Name: Loader.exe ]
+[ Everything String: size:6762557  ]
+[ SHA-1: 40a8c1055bc4fa50fb3c6566b47565b606c7bc66 ]
+[ SHA-256: 077a528d0bc23e6448f996cf57beedcce5334acb85a70e1be8a7f2033a10112d ]
+[ MD5: d8b0fc851cc7c06b878c7310400920d7 ]
+[ DPS: !2025/03/18:07:49:11! ]
+[ PcaSVC: 0x67b000 ]
+​[ DNS: p.mrcheat.cc ]
+[ LSASS: --- ]
+[ FIVEM PROCESS: p.mrcheat.cc]
+
+
+
+
+
+[ Name: NordVPNTM.exe ]
+[ Everything String: size:1425408 ]
+[ SHA-1: 430ef7824759dc2295eb6cc5591bf2558c71e350 ]
+[ SHA-256: 021f53c2328113f02db282d7bde017efcf807b1021173e497c06711a15d7f98f ]
+[ MD5: 8b923746242130bc39f9566cf8ab60dc ]
+[ DPS: !2023/03/11:14:46:52! ]
+[ PcaSVC: 0x164000 ]
+[ DNS: ---]
+
+
+
+
+Bypasser ----
+
+
+
+
+
+
+Strings Of Revenge Bypass 
+MD5bc07c3ecd34ed5cfb0a65668b7e4c7bb
+SHA-161411f1313825d72c36bab226a7231d8483fec50
+SHA-256bc5290b5968785eb7f4d564018cdf4abb71ebe7428d00d0f82e30dadc10d88c2
+Vhash0370c6757d5575555d1c1019z13z1fz1011z13z15z
+Authentihash16ed9e7690927900d811cfee2b9c37d15cd5ecf22a8fbdbe5351430776bd6af1
+Imphash36327f78d6ad8551040c87ad0af10077
+Rich PE header hash166c7b9c7a3e33d6e805ce1c02a5cfe4
+SSDEEP786432:DoJuNhDajbSU3hMV8olgdOw5m/YaWPGSlib90bHVLkHICWas:DGubWbTyud2wAAapHICWj
+TLSHT1AB8733579135A71FDAB9572888757C802DD73A28AECA818C154F01F38D273CFCF9A61A
+
+
+
+[ Name: kupa.exe ]
+[ Everything String:  30524928bytes ]
+[ SHA-1: 3f35bad72a04cd73e32781e286c428889c042a40]
+[ SHA-256: 04d71af3619c08973f4f227a05c9e1747c9bc3340141200f60849ddde570a388 ]
+[ MD5: 1ac0a5e4e741d814818d4574021f5bfd ]
+[ DPS: !2025/07/16:12:27:43! ]
+[ PcaSVC: 0x3710000 ]
+[ DNS: ped.rafaelreis.bio ]
+[ LSASS: - ]
+[ NVIDIA APP PROCESS: stopped.rafaelreis.bio ]
+
+
+
+[ Name: vc_redist.x64.exe ]
+[ Everything String: 4860928 bytes ]
+[ SHA-1: e3e2712d9818445b7007c32c3e85c319348c7d1d ]
+[ SHA-256: d17fed05b3cfea53105c757a69fda305aa47b63ca958374872e7caa44a94990f ]
+[ MD5: b105c7b9ba2863f939d5abd3fe6066ea ]
+[ DPS: !2025/05/09:16:48:44!0! ] 
+[ PcaSVC: 0x1424560 ]
+[ DNS: Keyauth.win ]
+[ LSASS: Keyauth.win ]
+[ FIVEM PROCESS: --- ]
+
+
+
+
+[ Name: 8F50.tmp ]
+[ Everything String: size:3773952 ]
+[ SHA-1: c4a94f680e78de9d86c5039a28fdebd8c4f481e8 ]
+[ SHA-256: 32cb1b8933160f01675a1d135a69c6c047508baf4424c063e509768186c2526c ]
+[ MD5: 92e03d1dc96f15106862360cd9ebbc53 ]
+[ DPS: !2025/07/27:01:59:59! ]
+[ PcaSVC: --- ]
+[ DNS: ---]
+[ LSASS: ---]
+[ FIVEM PROCESS: ---]
+
+
+
+
+[ Name: NVIDIA_Share_Container38.exe ]
+[ Everything String: size:5395968 ]
+[ SHA-1: aa2c122bc76638d308a31c80e1310a5ed4bb9678 ]
+[ SHA-256: b394c75d5cc7ed9b223b79f14d62835291a5dd23d191bdbd917df945de091b57 ]
+[ MD5: f5c4071f8e2d0c849a99be6385f14fa8 ]
+[ DPS: !2026/02/18:11:16:02! ]
+[ PcaSVC: 0x52a000 ]
+[ DNS: keyauth.win]
+[ LSASS: ---]
+
+
+

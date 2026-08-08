@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e ' *)",
+      "Bash(xargs grep -l \"safeJSONParse\")",
+      "Bash(dir /b \"c:\\\\Users\\\\batir\\\\Documents\\\\7x0.site\\\\7x0.site\" /a-d)"
+    ]
+  }
+}

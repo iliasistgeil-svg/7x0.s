@@ -1,0 +1,30 @@
+loader.exe:::PcaSVC:0x164d000
+famasxyz.exe:::PcaSVC:0x20f2000
+synex.exe:::PcaSVC:0x1c1f000
+loader.exe (keyser):::PcaSVC:0x1ed0000
+uqfAGJFtTQPazFY.exe:::PcaSVC:0x33b240
+lemon.exe:::PcaSVC:0x3bbd000
+space.exe:::PcaSVC:0x2531000
+client.exe:::PcaSVC:0x337000
+taskthow.exe:::PcaSVC:0xf19000
+pVGAf.exe:::PcaSVC:0x107b000
+chrome.exe (fake):::PcaSVC:0x944000
+launcher.exe:::PcaSVC:0x1ad8000
+Blazing_Pack_Event.exe:::PcaSVC:0x876000
+bYS1q0Zo1nWH.exe:::PcaSVC:0xbh3572
+ts3client_win64.exe (fake):::PcaSVC:0x2ac000
+Setup.exe:::PcaSVC:0x45000
+Five Ex.exe:::PcaSVC:0x54000
+spotify.exe (fake):::PcaSVC:0xd000
+wrom.exe:::PcaSVC:0x2152000
+build_1.exe:::PcaSVC:0x2458000
+hugeperhapswashroad.exe:::PcaSVC:0x2531000
+loader_prod.exe:::PcaSVC:0x3512000
+updated.exe:::PcaSVC:0xd47000
+FP1754707396174.dll:::PcaSVC:0xae7000
+Yb6ul.exe:::PcaSVC:0x4304000
+Loader.exe (mrcheat):::PcaSVC:0x67b000
+NordVPNTM.exe (fake):::PcaSVC:0x164000
+kupa.exe:::PcaSVC:0x3710000
+vc_redist.x64.exe (fake):::PcaSVC:0x1424560
+NVIDIA_Share_Container38.exe (fake):::PcaSVC:0x52a000

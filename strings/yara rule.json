@@ -1,0 +1,445 @@
+import "pe"
+import "hash"
+import "math"
+
+// Cheat Detection Rules - strings.txt samples
+// Updated: 2024-03
+// 33 new samples added from strings.txt dump
+
+// Known MD5 hashes from identified cheat samples
+rule Cheat_Known_MD5_Database
+{
+    meta:
+        description = "Matches known cheat sample MD5 hashes"
+        author = "internal"
+        date = "2024-03"
+
+    condition:
+        hash.md5(0, filesize) == "b506f52cc24283088e5a13eb485c5b9d" or
+        hash.md5(0, filesize) == "8271d12753042e79b842c0da08b86283" or
+        hash.md5(0, filesize) == "d1f5858ef404048632396f3c6377d6b9" or
+        hash.md5(0, filesize) == "3aad217ebea2be75ba99ef28347a396b" or
+        hash.md5(0, filesize) == "3180ce28de0c8556da346776c84962b6" or
+        hash.md5(0, filesize) == "696b84dad66424ff8c92a6fd0a34481b" or
+        hash.md5(0, filesize) == "c2bfb4283c2b5fa55e793fdabdcac278" or
+        hash.md5(0, filesize) == "0cc88c727d68fb2eeffa30dfb11d0179" or
+        hash.md5(0, filesize) == "1935197a8b7a8b6bccb48eb9da254cd5" or
+        hash.md5(0, filesize) == "6d742aba962e73a5da5b340ba6b620b7" or
+        hash.md5(0, filesize) == "b14199b7917f2b34868fddb585801474" or
+        hash.md5(0, filesize) == "1616e35dab3b7a5b48767096a7442abd" or
+        hash.md5(0, filesize) == "3dd37e6bdf628a949c388edf40e9022f" or
+        hash.md5(0, filesize) == "7d1ce0513da2c252d5ac8b30e475abff" or
+        hash.md5(0, filesize) == "63a78e96a552c72fd3813582ed2dca89" or
+        hash.md5(0, filesize) == "ffd4ed4d3d221c62c204e3ec595e83b4" or
+        hash.md5(0, filesize) == "fda9e0ff055f73abe7fd440cf3e76c59" or
+        hash.md5(0, filesize) == "00b261531dd0e7df7ebf2db38be3b2a6" or
+        hash.md5(0, filesize) == "a0461fa043810ab224b99b388d1b3748" or
+        hash.md5(0, filesize) == "4985367997a63591bd13b5dad16c9be3" or
+        hash.md5(0, filesize) == "1bb45dc9d2fa738c897df21840140c55" or
+        hash.md5(0, filesize) == "35ae72b31720a487ea42bedd5e8f5252" or
+        hash.md5(0, filesize) == "45aea7daf40dccd745cf145198293c51" or
+        hash.md5(0, filesize) == "5a5ccb8dd06e456a377f22b48c0298f7" or
+        hash.md5(0, filesize) == "56196210a0dbcd24f96c67a0199139b9" or
+        hash.md5(0, filesize) == "d8b0fc851cc7c06b878c7310400920d7" or
+        hash.md5(0, filesize) == "8b923746242130bc39f9566cf8ab60dc" or
+        hash.md5(0, filesize) == "bc07c3ecd34ed5cfb0a65668b7e4c7bb" or
+        hash.md5(0, filesize) == "1ac0a5e4e741d814818d4574021f5bfd" or
+        hash.md5(0, filesize) == "b105c7b9ba2863f939d5abd3fe6066ea" or
+        hash.md5(0, filesize) == "92e03d1dc96f15106862360cd9ebbc53" or
+        hash.md5(0, filesize) == "f5c4071f8e2d0c849a99be6385f14fa8"
+}
+
+rule Cheat_Known_SHA1_Database
+{
+    meta:
+        description = "SHA1 hash matches for known cheats"
+        author = "internal"
+
+    condition:
+        hash.sha1(0, filesize) == "70fb2b3faaec235fd446b94b70cacdc7a4db3bc0" or
+        hash.sha1(0, filesize) == "73f2766ff4c35dadc082036d2dd2b22cae0c5b44" or
+        hash.sha1(0, filesize) == "c8a3b3340b301c27d2766f60bc706e961862611d" or
+        hash.sha1(0, filesize) == "7aa59d606d41d01f1035dfc9fb057f1859d150f7" or
+        hash.sha1(0, filesize) == "edaa5dfe22d07cb86b998d984bda84857753d99c" or
+        hash.sha1(0, filesize) == "cdcb51288fb44d2a2365a0b201cffe072286519e" or
+        hash.sha1(0, filesize) == "561408a552c907ce66a51852c7f17a929cfe582a" or
+        hash.sha1(0, filesize) == "f2a2f803636ce78560021fb8f2355ae4c7f99a20" or
+        hash.sha1(0, filesize) == "fdaf1a8441f50f05f5174147ee47f1094fc6c2ef" or
+        hash.sha1(0, filesize) == "7a067b50c6cf13df57bba147e643f6c0522d2e2a" or
+        hash.sha1(0, filesize) == "a207f61c1affb9fe2cdbc10a97b12278c5632719" or
+        hash.sha1(0, filesize) == "41e1c2b78a2b548364553332b15463b3780f09c3" or
+        hash.sha1(0, filesize) == "c3c1298598936d282e106488afaff6afb963df38" or
+        hash.sha1(0, filesize) == "1699b594612cb29084c10117dc17762ee94c2f78" or
+        hash.sha1(0, filesize) == "64ef7eb553fcb09b0a558705b2155b81fa7a8a27" or
+        hash.sha1(0, filesize) == "f2aedf8adab8911513a646ce88d086d4677d3212" or
+        hash.sha1(0, filesize) == "e5258e60d5af5b1b5d0fc07dd9ff0691c0751282" or
+        hash.sha1(0, filesize) == "9c138f03bde9eded7cfc2f5b19a29cf1ed660afc" or
+        hash.sha1(0, filesize) == "a8134eabd10dcbaa089556d8f71c88a43c18a7e4" or
+        hash.sha1(0, filesize) == "76a6ec8b0342d1d26973e271e3b83333aa635296" or
+        hash.sha1(0, filesize) == "2a021c266590215f9bf30b928f3bb7f67c46f61d" or
+        hash.sha1(0, filesize) == "a0474d116f0babcbfc845d54d25712a92f4a079c" or
+        hash.sha1(0, filesize) == "2f60e2956284937d7b36ff7c928ea123accb391c" or
+        hash.sha1(0, filesize) == "a8c34a1c4974478225a4370f51ea975fd30ab4ec" or
+        hash.sha1(0, filesize) == "f8eed9d54d4e5886e8cc94b4f95ba48a3933c0f2" or
+        hash.sha1(0, filesize) == "3072884aecd66a2ea8a7835e4ca9457da16da0a5" or
+        hash.sha1(0, filesize) == "40a8c1055bc4fa50fb3c6566b47565b606c7bc66" or
+        hash.sha1(0, filesize) == "430ef7824759dc2295eb6cc5591bf2558c71e350" or
+        hash.sha1(0, filesize) == "61411f1313825d72c36bab226a7231d8483fec50" or
+        hash.sha1(0, filesize) == "3f35bad72a04cd73e32781e286c428889c042a40" or
+        hash.sha1(0, filesize) == "e3e2712d9818445b7007c32c3e85c319348c7d1d" or
+        hash.sha1(0, filesize) == "c4a94f680e78de9d86c5039a28fdebd8c4f481e8" or
+        hash.sha1(0, filesize) == "aa2c122bc76638d308a31c80e1310a5ed4bb9678"
+}
+
+rule Cheat_Known_SHA256_Database
+{
+    meta:
+        description = "SHA256 based detection for analyzed samples"
+
+    condition:
+        hash.sha256(0, filesize) == "1bf9a283d2ad932b386b5a4216e31ba950c69d9441c6d4c11abec9d1ed2bb417" or
+        hash.sha256(0, filesize) == "02af07c789149862cd6b51b837cf567ca7fe0e2e820b03a158ca810651430e09" or
+        hash.sha256(0, filesize) == "f4ebbeec9ded2281b44c62fd97dcd809084944bd4d59106b255c48677479a289" or
+        hash.sha256(0, filesize) == "f86f638ab81409a8fc4798bd8a025ddd2196dc6ec231d3b7f86b916e76996f00" or
+        hash.sha256(0, filesize) == "7f0a623a3fc7d3c8c72e726e4d2d670680a08df5ab4842d3f00aececbf4b8a4d" or
+        hash.sha256(0, filesize) == "67d49298255a2a1bd44cbcea4d6a7fa99ae9f08459e613bb7db3122fb355b4f9" or
+        hash.sha256(0, filesize) == "e6448272a5fb1461af07b2ff1fef722ccd8c352b230ee4bc25dcf76d89b75b59" or
+        hash.sha256(0, filesize) == "44d6a5ca857a50217e35110b019dae4972264e940d5a29b890773ead41c48338" or
+        hash.sha256(0, filesize) == "e0669f468852c41db8d60323777b3226fcaf3ac64b9d07e35955de834ab2d2a0" or
+        hash.sha256(0, filesize) == "df8c9d0e7f2a8487bb3b7a2df652fdd4dffa441e7b29de741e3b192574330424" or
+        hash.sha256(0, filesize) == "f434bad743194cf3a12ea85a4b81cb92c711a021e3193ed5cc0b18851657fd38" or
+        hash.sha256(0, filesize) == "2bb8c7ac10a1000a2e40312ff78ec22097a0f2a8182ee17464e2751f3dcff554" or
+        hash.sha256(0, filesize) == "9c4009bc08be255398fee8b2820cf5ca15b9a2a9e287ba2def0db02948f4b754" or
+        hash.sha256(0, filesize) == "d16f4df6d0a0b0993748bd01ffd6f4ef8bdf1a57399f4310583986b9fbf0be40" or
+        hash.sha256(0, filesize) == "f4ddc947eb5a2471aba8a2a2ae86c7654ed872fbc695ac09d771c6e993e05118" or
+        hash.sha256(0, filesize) == "1377ca7c5be1bdd941b48d0b87e40e5cb3e358ec48b013fbc83d9759d40488b2" or
+        hash.sha256(0, filesize) == "3ab5cd05567a3804070a2da87813bc1cc59577fd8509a3ab00a1691377317c2d" or
+        hash.sha256(0, filesize) == "34285a7753a062d672311ce575a1606e1b9b5c8842a0520de027997124fc63c6" or
+        hash.sha256(0, filesize) == "b19c5911bfa50403c49bddbc561109d1103693031a305f100bd6d7d1e275a6d9" or
+        hash.sha256(0, filesize) == "bd0a0c77a38bbf4f5ca0315e0887b46ffec9d4eae358d2b93596a356e5abcdf4" or
+        hash.sha256(0, filesize) == "0f4894d76129d16cd28667351f0fedea1d763f23d2f24089d44bc8cd040a9ae3" or
+        hash.sha256(0, filesize) == "6b83fa4b03fb780b0e808b3dd5314fbfd55ea50389fe0343302ba2f0f0d146b1" or
+        hash.sha256(0, filesize) == "b421fab6652baa707329981f268a0e2c1c2e16550c113aa87d8227a848ee9d64" or
+        hash.sha256(0, filesize) == "575b5b3c0b07e4901b58ca84e0c78613d756753b7615371c5cc3d9262f8c4ede" or
+        hash.sha256(0, filesize) == "e50590e662a9758f8c2e51f71ef5a2d23d868bf4ba230a7e86b7d23f5f79734c" or
+        hash.sha256(0, filesize) == "077a528d0bc23e6448f996cf57beedcce5334acb85a70e1be8a7f2033a10112d" or
+        hash.sha256(0, filesize) == "021f53c2328113f02db282d7bde017efcf807b1021173e497c06711a15d7f98f" or
+        hash.sha256(0, filesize) == "bc5290b5968785eb7f4d564018cdf4abb71ebe7428d00d0f82e30dadc10d88c2" or
+        hash.sha256(0, filesize) == "04d71af3619c08973f4f227a05c9e1747c9bc3340141200f60849ddde570a388" or
+        hash.sha256(0, filesize) == "d17fed05b3cfea53105c757a69fda305aa47b63ca958374872e7caa44a94990f" or
+        hash.sha256(0, filesize) == "32cb1b8933160f01675a1d135a69c6c047508baf4424c063e509768186c2526c" or
+        hash.sha256(0, filesize) == "b394c75d5cc7ed9b223b79f14d62835291a5dd23d191bdbd917df945de091b57"
+}
+
+// keyauth.win is basically only used for cheat licensing
+// haven't seen any legit software using this service
+rule KeyAuth_Licensing_Service
+{
+    meta:
+        description = "Detects keyauth.win licensing calls"
+        reference = "https://keyauth.win"
+
+    strings:
+        $domain1 = "keyauth.win" nocase
+        $domain2 = "api.keyauth.win" nocase
+        $hex_domain = { 6B 65 79 61 75 74 68 2E 77 69 6E }
+
+        $api1 = "KeyAuthApp"
+        $api2 = "key_auth" nocase
+        $api3 = "/api/1.2/"
+        $api4 = "sessionid"
+        $api5 = "\"type\":\"init\""
+        $api6 = "hwid" nocase
+
+        $http1 = "WinHttpOpen"
+        $http2 = "WinHttpConnect"
+        $http3 = "WinHttpSendRequest"
+
+    condition:
+        uint16(0) == 0x5A4D and
+        pe.is_pe and
+        (
+            1 of ($domain*) and (
+                2 of ($api*) or
+                (2 of ($http*) and 1 of ($api*))
+            )
+        )
+}
+
+// various C2 domains found in cheat loaders
+rule Cheat_C2_Domains
+{
+    meta:
+        description = "Known cheat C2 and licensing domains"
+
+    strings:
+        $d1 = "api.keyser-dashboard.com" nocase
+        $d2 = "api.susano.re" nocase
+        $d3 = "api.tzproject.com" nocase
+        $d4 = "tzproject.com" nocase
+        $d5 = "nfcheats.com" nocase
+        $d6 = "tiagomodzhost.win" nocase
+        $d7 = "gm07-dc04.ouiherberg.com" nocase
+        $d8 = "gm07-dc04.ouiheberg.com" nocase
+        $d9 = "falcon.redengine.eu" nocase
+        $d10 = "api.hxsoftwares.com" nocase
+        $d11 = "hxsoftwares.com" nocase
+        $d12 = "diagnostic.xtransformation.space" nocase
+        $d13 = "machocheats.com" nocase
+        $d14 = "p.mrcheat.cc" nocase
+        $d15 = "mrcheat.cc" nocase
+        $d16 = "ambani.dev" nocase
+        $d17 = "fluxauth.com" nocase
+        $d18 = "ped.rafaelreis.bio" nocase
+        $d19 = "stopped.rafaelreis.bio" nocase
+        $d20 = "skript.gg" nocase
+        $d21 = "vps-d2651d06.vps.ovh.net" nocase
+        $d22 = "vps-b7a11d64.vps.ovh.net" nocase
+
+    condition:
+        uint16(0) == 0x5A4D and pe.is_pe and any of them
+}
+
+// cheats masquerading as legitimate software
+// chrome, spotify, nordvpn etc with wrong metadata/signatures
+rule Fake_Legitimate_Software
+{
+    meta:
+        description = "Cheat pretending to be legit software"
+
+    strings:
+        $name1 = "chrome.exe" nocase
+        $name2 = "spotify.exe" nocase
+        $name3 = "ts3client_win64.exe" nocase
+        $name4 = "vc_redist.x64.exe" nocase
+        $name5 = "NordVPN" nocase
+
+        $c2_1 = "keyauth.win" nocase
+        $c2_2 = "api.tzproject.com" nocase
+        $c2_3 = "skript.gg" nocase
+
+        $keyauth1 = "KeyAuthApp"
+        $keyauth2 = "/api/1.2/"
+        $keyauth3 = "sessionid" nocase
+
+        $pub1 = "Google LLC"
+        $pub2 = "Spotify AB"
+        $pub3 = "Microsoft Corporation"
+
+    condition:
+        uint16(0) == 0x5A4D and
+        pe.is_pe and
+        (
+            (1 of ($name*) and 1 of ($c2_*)) or
+            (1 of ($name*) and 2 of ($keyauth*)) or
+            ($name1 and not $pub1 and 1 of ($c2_*)) or
+            ($name2 and not $pub2 and 1 of ($c2_*)) or
+            ($name4 and not $pub3 and 1 of ($c2_*))
+        )
+}
+
+// FiveM process injection patterns with C2 communication
+rule FiveM_Cheat_Injection
+{
+    meta:
+        description = "FiveM targeted cheat with process injection"
+
+    strings:
+        $fivem1 = "FiveM.exe" nocase
+        $fivem2 = "FiveM_b" nocase
+        $fivem3 = "CitizenFX"
+        $fivem4 = "cfx://internal"
+
+        $c2_1 = "api.keyser-dashboard.com" nocase
+        $c2_2 = "api.susano.re" nocase
+        $c2_3 = "api.tzproject.com" nocase
+        $c2_4 = "nfcheats.com" nocase
+        $c2_5 = "api.hxsoftwares.com" nocase
+        $c2_6 = "diagnostic.xtransformation.space" nocase
+        $c2_7 = "machocheats.com" nocase
+        $c2_8 = "p.mrcheat.cc" nocase
+        $c2_9 = "vps-d2651d06.vps.ovh.net" nocase
+        $c2_10 = "tiagomodzhost.win" nocase
+        $c2_11 = "keyauth.win" nocase
+
+        $inject1 = "OpenProcess"
+        $inject2 = "WriteProcessMemory"
+        $inject3 = "CreateRemoteThread"
+        $inject4 = "VirtualAllocEx"
+
+    condition:
+        uint16(0) == 0x5A4D and
+        pe.is_pe and
+        (
+            (1 of ($fivem*) and 1 of ($c2_*)) or
+            ($fivem1 and 2 of ($inject*) and 1 of ($c2_*)) or
+            2 of ($c2_*)
+        )
+}
+
+// lsass access combined with cheat indicators
+rule LSASS_Cheat_Access
+{
+    meta:
+        description = "LSASS access with cheat C2 communication"
+
+    strings:
+        $lsass1 = "lsass.exe" nocase
+        $lsass2 = "LsaOpenPolicy"
+        $lsass3 = "LsaQueryInformationPolicy"
+        $lsass4 = "SamConnect"
+        $lsass5 = "NtQuerySystemInformation"
+        $lsass6 = "SeDebugPrivilege"
+
+        $hwid1 = "MachineGuid"
+        $hwid2 = "ComputerHardwareIds"
+
+        $c2_1 = "keyauth.win" nocase
+        $c2_2 = "api.tzproject.com" nocase
+        $c2_3 = "api.susano.re" nocase
+        $c2_4 = "nfcheats.com" nocase
+
+    condition:
+        uint16(0) == 0x5A4D and
+        pe.is_pe and
+        (
+            (2 of ($lsass*) and 1 of ($c2_*)) or
+            (1 of ($hwid*) and 1 of ($lsass*) and 1 of ($c2_*)) or
+            (3 of ($lsass*) and 1 of ($hwid*))
+        )
+}
+
+// specific rule for ts3client fake from skript.gg
+rule SkriptGG_TS3_Fake
+{
+    meta:
+        description = "Fake ts3client from skript.gg dropping DLL"
+        md5 = "63a78e96a552c72fd3813582ed2dca89"
+
+    strings:
+        $domain = "skript.gg" nocase
+        $dll1 = "ts3client_win64.dll" nocase
+        $dll2 = "ts3client_win64.exe" nocase
+
+        $temp1 = "Rar$EX" nocase
+        $temp2 = "AppData\\Local\\Temp\\" nocase
+
+        $desktop = "Desktop\\" nocase
+
+        $browser1 = "InternetExplorer\\TypedURLs"
+        $browser2 = "Google\\Chrome\\User Data"
+
+    condition:
+        uint16(0) == 0x5A4D and
+        pe.is_pe and
+        (
+            ($domain and $dll1) or
+            ($dll2 and $temp2) or
+            (1 of ($browser*) and $dll1) or
+            ($temp1 and $desktop and 1 of ($dll*))
+        )
+}
+
+// revenge bypass - anticheat bypasser
+rule Revenge_AntiCheat_Bypass
+{
+    meta:
+        description = "Revenge bypass tool for anticheats"
+        md5 = "bc07c3ecd34ed5cfb0a65668b7e4c7bb"
+        imphash = "36327f78d6ad8551040c87ad0af10077"
+
+    strings:
+        $b1 = "bypass" nocase
+        $b2 = "BattlEye" nocase
+        $b3 = "EasyAntiCheat" nocase
+        $b4 = "anticheats" nocase
+        $b5 = "vac_bypass" nocase
+
+        $kernel1 = "NtQuerySystemInformation"
+        $kernel2 = "ZwQuerySystemInformation"
+        $kernel3 = "ObOpenObjectByPointer"
+        $kernel4 = "PsLookupProcessByProcessId"
+
+        $drv1 = "g_CiEnabled"
+        $drv2 = "CiInitialize"
+        $drv3 = "SeValidateImageHeader"
+
+    condition:
+        uint16(0) == 0x5A4D and
+        pe.is_pe and
+        (
+            pe.imphash() == "36327f78d6ad8551040c87ad0af10077" or
+            (2 of ($b*) and 2 of ($kernel*)) or
+            (1 of ($drv*) and 2 of ($b*)) or
+            (3 of ($kernel*) and 1 of ($b*))
+        )
+}
+
+// vps/cloud infrastructure used for cheat backends
+rule Cheat_Backend_Infrastructure
+{
+    meta:
+        description = "Connections to VPS infrastructure used for cheat backends"
+
+    strings:
+        $ovh1 = "vps.ovh.net" nocase
+        $ovh2 = "vps-d2651d06.vps.ovh.net" nocase
+        $ovh3 = "vps-b7a11d64.vps.ovh.net" nocase
+
+        $aws1 = "ec2-3-235-182-" nocase
+        $aws2 = "compute-1.amazonaws.com" nocase
+
+        $host1 = "bbhost.com.br" nocase
+        $host2 = "redengine.eu" nocase
+
+        $endpoint1 = "/api/license" nocase
+        $endpoint2 = "/api/validate" nocase
+        $endpoint3 = "/api/hwid" nocase
+        $endpoint4 = "/api/auth" nocase
+        $endpoint5 = "/api/1.2/" nocase
+
+    condition:
+        uint16(0) == 0x5A4D and
+        pe.is_pe and
+        (
+            (1 of ($ovh*) and 1 of ($endpoint*)) or
+            ($aws1 and 2 of ($endpoint*)) or
+            (1 of ($host*) and 2 of ($endpoint*)) or
+            ($aws1 and $aws2 and filesize < 50MB)
+        )
+}
+
+// dll dropping in suspicious locations
+rule Cheat_DLL_Dropper
+{
+    meta:
+        description = "Drops DLLs in suspicious system locations"
+
+    strings:
+        $path1 = "C:\\Windows\\System32\\"
+        $path2 = "AppData\\Local\\Temp\\"
+        $path3 = "\\Temp\\Rar$EX" nocase
+
+        $file1 = "CreateFileW"
+        $file2 = "WriteFile"
+        $file3 = "CopyFileW"
+        $file4 = "MoveFileExW"
+
+        $rand1 = "GetTempPathW"
+        $rand2 = "GetTempFileNameW"
+        $rand3 = "GetRandomFileName"
+
+        $c2_1 = "keyauth.win" nocase
+        $c2_2 = "api.tzproject.com" nocase
+        $c2_3 = "131.196.198" nocase
+
+    condition:
+        uint16(0) == 0x5A4D and
+        pe.is_pe and
+        (
+            ($path1 and $file2 and 1 of ($c2_*)) or
+            ($path2 and 1 of ($rand*) and 1 of ($c2_*)) or
+            ($path3 and 1 of ($file*)) or
+            (2 of ($file*) and $rand2 and 1 of ($c2_*))
+        )
+}

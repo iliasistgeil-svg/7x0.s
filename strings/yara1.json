@@ -1,0 +1,72 @@
+{
+  "anticheat_database": {
+    "version": "2024-03",
+    "target": "FiveM Custom String Detection",
+    "rules": [
+      {
+        "id": "RULE_001",
+        "name": "Cheat_Known_Hashes",
+        "description": "Datenbank bekannter MD5, SHA1 und SHA256 Cheat-Signaturen",
+        "hashes": {
+          "md5": [
+            "b506f52cc24283088e5a13eb485c5b9d", "8271d12753042e79b842c0da08b86283", "d1f5858ef404048632396f3c6377d6b9",
+            "3aad217ebea2be75ba99ef28347a396b", "3180ce28de0c8556da346776c84962b6", "696b84dad66424ff8c92a6fd0a34481b"
+          ],
+          "sha1": [
+            "70fb2b3faaec235fd446b94b70cacdc7a4db3bc0", "73f2766ff4c35dadc082036d2dd2b22cae0c5b44", "c8a3b3340b301c27d2766f60bc706e961862611d"
+          ],
+          "sha256": [
+            "1bf9a283d2ad932b386b5a4216e31ba950c69d9441c6d4c11abec9d1ed2bb417", "02af07c789149862cd6b51b837cf567ca7fe0e2e820b03a158ca810651430e09"
+          ]
+        }
+      },
+      {
+        "id": "RULE_002",
+        "name": "KeyAuth_Licensing",
+        "description": "Erkennt das KeyAuth-System, das fast ausschließlich für Cheat-Lizenzen genutzt wird",
+        "indicators": {
+          "domains": ["keyauth.win", "api.keyauth.win"],
+          "strings": ["KeyAuthApp", "key_auth", "/api/1.2/", "sessionid", "hwid"],
+          "methods": ["WinHttpOpen", "WinHttpConnect", "WinHttpSendRequest"]
+        }
+      },
+      {
+        "id": "RULE_003",
+        "name": "Cheat_C2_Infrastructure",
+        "description": "Bekannte Command & Control Domains von Cheat-Anbietern",
+        "malicious_domains": [
+          "api.keyser-dashboard.com", "api.susano.re", "api.tzproject.com", 
+          "nfcheats.com", "falcon.redengine.eu", "api.hxsoftwares.com", 
+          "machocheats.com", "mrcheat.cc", "skript.gg", "redengine.eu"
+        ]
+      },
+      {
+        "id": "RULE_004",
+        "name": "FiveM_Specific_Injection",
+        "description": "Erkennt Versuche, Code in FiveM Prozesse zu injizieren",
+        "target_processes": ["FiveM.exe", "FiveM_b", "CitizenFX"],
+        "suspicious_apis": [
+          "OpenProcess", "WriteProcessMemory", "CreateRemoteThread", "VirtualAllocEx"
+        ]
+      },
+      {
+        "id": "RULE_005",
+        "name": "LSASS_HardwareID_Stealer",
+        "description": "Zugriff auf LSASS oder Hardware-IDs in Kombination mit Cheat-Domains",
+        "keywords": ["lsass.exe", "LsaOpenPolicy", "MachineGuid", "ComputerHardwareIds"]
+      },
+      {
+        "id": "RULE_006",
+        "name": "Anticheat_Bypass_Tools",
+        "description": "Erkennt Tools, die aktiv versuchen EAC, BattlEye oder VAC zu umgehen",
+        "imphash": "36327f78d6ad8551040c87ad0af10077",
+        "keywords": ["bypass", "BattlEye", "EasyAntiCheat", "vac_bypass", "g_CiEnabled"]
+      }
+    ],
+    "detection_logic": {
+      "pe_only": true,
+      "check_header": "0x5A4D",
+      "action_on_match": "flag_and_report"
+    }
+  }
+}

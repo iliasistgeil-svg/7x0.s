@@ -1,0 +1,467 @@
+erfolgreich[FiveM.exe]:::FiveM.exe
+redengin data name 128.6.24:::visitweathermuchplanetcell.exe
+cc cleaner:::CCleaner64.exe
+cc cleaner:::CCleaner64
+Macho System File (Explorer):::EchoDrv.sys
+Ghost (rage-scripting-fivem.dll) (Explorer):::C:\Windows\INF\rage-scripting-fivem.dll
+Process Hacker (Explorer):::\Process Hacker 2\ProcessHacker.exe
+BleachBit (Explorer):::bleachbit.xe
+Loader (Explorer):::loader.exe
+Loader (Explorer):::loader.html.exe
+RWiper (Explorer):::RWClean.exe
+Eulen (Explorer):::password_is_eulen.rar
+Eulen (Explorer):::password_is_eulen.zip
+TZX (Explorer):::TZX.zip
+TZ (Explorer):::TZ.zip
+TZ (Explorer):::TZ.rar
+RedEngine (Explorer):::public.rar
+RedEngine (Explorer):::public.zip
+CC Cleaner (Explorer):::CCleaner64.exe
+ImGui Found (Explorer):::imgui.ini
+ImGui Found GTA V (Explorer):::\Grand Theft Auto V\imgui.ini
+Eulen Dump (Explorer):::C:\eulen
+RedEngine Dump (Explorer):::C:\redENGINE
+Cheat Config .json (Explorer):::\config\config.json
+Possible TZ/X Packages (Explorer):::packages.json
+Cutiehook Config (Explorer):::loader.data
+Gosth File (Explorer):::abc.abc
+USBDeview (Explorer):::USBDeview.exe
+Monster Exe (Explorer):::loader.vmp.exe
+Monster Rar (Explorer):::senha_monster.rar
+RedEngine Settings (Explorer):::settings.cock
+RedEngine Instructions (Explorer):::INSTRUCTIONS.txt
+ClownfishVoiceChanger (Explorer):::\ClownfishVoiceChanger\ClownfishVoiceChanger.xe
+AI Folder (Explorer):::\citizen\common\data\ai
+Hider (visualsettings) (Explorer):::visualsettings.bat
+Hider (grasslowsettings) (Explorer):::grasslowsettings.bat
+HX Hider (Explorer):::GFSDK_TXAA.win64.bat
+Plugin d3d10.dll (Explorer):::\plugins\d3d10.dll
+Possible Bigger Hitbox (x64a.rpf) (Explorer):::x64a.rpf
+Eulen (loader_prod) (Explorer):::loader_prod.exe
+GSFF Spoofer (Explorer):::GSFF-SCHPOOFER.exe
+Fast Ladders (GamboHub) (Explorer):::Fast_Ladders_by_GamboHub.rar
+Ladders Fly (GamboHub) (Explorer):::LaddersFly_GamboHub.rar
+Take Half Damage (GamboHub) (Explorer):::Take_Half_Damage_by_GamboHub.rar
+redengin data name 128.6.24:::visitweathermuchplanetcell.exe
+cc cleaner:::CCleaner64.exe
+cc cleaner:::CCleaner64
+Macho System File (Explorer):::EchoDrv.sys
+Macho System File (Explorer):::EchoDrv.sys
+Ghost (rage-scripting-fivem.dll) (Explorer):::C:\Windows\INF\rage-scripting-fivem.dll
+Process Hacker (Explorer):::\Process Hacker 2\ProcessHacker.exe
+BleachBit (Explorer):::bleachbit.xe
+Loader (Explorer):::loader.exe
+Loader (Explorer):::loader.html.exe
+RWiper (Explorer):::RWClean.exe
+Eulen (Explorer):::password_is_eulen.rar
+Eulen (Explorer):::password_is_eulen.zip
+TZX (Explorer):::TZX.zip
+TZ (Explorer):::TZ.zip
+TZ (Explorer):::TZ.rar
+RedEngine (Explorer):::public.rar
+RedEngine (Explorer):::public.zip
+CC Cleaner (Explorer):::CCleaner64.exe
+ImGui Found (Explorer):::imgui.ini
+ImGui Found GTA V (Explorer):::\Grand Theft Auto V\imgui.ini
+Eulen Dump (Explorer):::C:\eulen
+Eulen Dump (Explorer):::C:\eulen
+RedEngine Dump (Explorer):::C:\redENGINE
+Cheat Config .json (Explorer):::\config\config.json
+Possible TZ/X Packages (Explorer):::packages.json
+Cutiehook Config (Explorer):::loader.data
+Gosth File (Explorer):::abc.abc
+USBDeview (Explorer):::USBDeview.exe
+Monster Exe (Explorer):::loader.vmp.exe
+Monster Rar (Explorer):::senha_monster.rar
+RedEngine Settings (Explorer):::settings.cock
+RedEngine Instructions (Explorer):::INSTRUCTIONS.txt
+ClownfishVoiceChanger (Explorer):::\ClownfishVoiceChanger\ClownfishVoiceChanger.exe
+AI Folder (Explorer):::\citizen\common\data\ai
+Hider (visualsettings) (Explorer):::visualsettings.bat
+Hider (grasslowsettings) (Explorer):::grasslowsettings.bat
+HX Hider (Explorer):::GFSDK_TXAA.win64.bat
+Plugin d3d10.dll (Explorer):::\plugins\d3d10.dll
+Possible Bigger Hitbox (x64a.rpf) (Explorer):::x64a.rpf
+Eulen (loader_prod) (Explorer):::loader_prod.exe
+GSFF Spoofer (Explorer):::GSFF-SCHPOOFER.exe
+Skript (usbdeview-x64.zip) (Explorer):::usbdeview-x64.zip
+Skript (USBDeview.exe) (Explorer):::USBDeview.exe
+XHair (Explorer):::xhair.fx
+Fast Ladders (GamboHub) (Explorer):::Fast_Ladders_by_GamboHub.rar
+Ladders Fly (GamboHub) (Explorer):::LaddersFly_GamboHub.rar
+Take Half Damage (GamboHub) (Explorer):::Take_Half_Damage_by_GamboHub.rar
+No Recoil (GamboHub) (Explorer):::No_Recoil_by_GamboHub.rar
+Fast Run 1-3x (GamboHub) (Explorer):::Fast_Run_1-3x_by_GamboHub.rar
+No Reload (GamboHub) (Explorer):::NoReaload_GamboHub.rar
+Extra Skills V3 (GamboHub) (Explorer):::Extra_Skills_V3_GamboHub.rar
+Remove Roll (GamboHub) (Explorer):::Remove_Roll_GamboHub.rar
+Faster einsteigen (GamboHub) (Explorer):::Faster_einsteigen_by_GamboHub.rar
+Shoot Walls (GamboHub) (Explorer):::Shoot_Walls_by_GamboHub.rar
+God Mode (GamboHub) (Explorer):::Godmode_file_by_GamboHub.rar
+Advanced Drive By (GamboHub) (Explorer):::advanced_drive_by_-_by_gambohub.rar
+Rocket Boost Vechicles (GamboHub) (Explorer):::Rocket_Boost_Vehicles_by_GamboHub.rar
+Flying MK1 Bikes (GamboHub) (Explorer):::Flying_MK1_Bikes_by_GamboHub.rar
+Flying Sultan (GamboHub) (Explorer):::flying_sultan_by_gambohub.rar
+Flying BMX (GamboHub) (Explorer):::Flying_BMX_by_Gambohub.rar
+Better Flying Camera (GamboHub) (Explorer):::Better_flying_camera_by_gambohub.rar
+Super Jump (GamboHub) (Explorer):::Super_Jump_by_Gambohub.rar
+Triaden Shortcut (GamboHub) (Explorer):::triaden_shortcut_by_gambohub.rar
+Shortcut (GamboHub) (Explorer):::shortcut_by_gambohub.rar
+Skatepark Shortcut (GamboHub) (Explorer):::Skatepark_shortcut_by_gambohub.rar
+MD Shortcut (GamboHub) (Explorer):::md_shortcut_by_gambohub.rar
+Playboyvilla Shortcut (GamboHub) (Explorer):::playboyvilla_shortcut_by_gambohub.rar
+Air Control (GamboHub) (Explorer):::air_control_by_gambohub.rar
+No Props V2 (GamboHub) (Explorer):::No_Props_V2_GamboHub.rar
+Glow Ego (GamboHub) (Explorer):::Glow-Ego_GamboHub.rar
+Magic Escape (GamboHub) (Explorer):::magic_escape_by_gambohub.rar
+No Props V2 (GamboHub) (Explorer):::No_Props_V2_GamboHub.rar
+Glow Ego (GamboHub) (Explorer):::Glow-Ego_GamboHub.rar
+Magic Escape (GamboHub) (Explorer):::magic_escape_by_gambohub.rar
+Magic Escape (GamboHub) (Explorer):::magic_escape_by_gambohub_1.rar
+Magic Escape (GamboHub) (Explorer):::magic_escape_3_by_gambohub.rar
+Faster Roll (GamboHub) (Explorer):::faster roll by gambohub.rar
+One Punch (GamboHub) (Explorer):::one_punch_by_gambohub.rar
+One Punch Modsfolder (GamboHub) (Explorer):::One_Punch_by_Gambohub_For_Modsfolder.rar
+Drive On Water (GamboHub) (Explorer):::DriveOnWater_GamboHub.rar
+Faster Car (GamboHub) (Explorer):::faster_car_by_gambohub.rar
+Extra Skills (GamboHub) (Explorer):::ExtraSkills_GamboHub.rar
+Extra Skills V2 (GamboHub) (Explorer):::Extra_Skills_V2_GamboHub.rar
+No Cactus V3 (GamboHub) (Explorer):::No_Cactus_V3_by_GamboHub_1.rar
+No Leaves (GamboHub) (Explorer):::No_Leaves_by_GamboHub.rar
+ReShade found (dxgi.dll) (Explorer):::\FiveM.app\plugins\dxgi.dll
+AimBot DLL (aimbot.dll) (Explorer):::aimbot.dll
+Project Loader Config (Explorer):::p5m_free.ini
+Alien Lua Menu (Alien_Menu.lua) (Explorer):::Alien_Menu.lua
+Alokas Lua Menu (Alokas666.lua) (Explorer):::Alokas666.lua
+Extrude Lua Menu (extro.lua) (Explorer):::extro.lua
+Fallout Lua Menu (Fallout.lua) (Explorer):::Fallout.lua
+Fallout Lua Menu (falloutmenu.lua) (Explorer):::falloutmenu.lua
+Galaxy Lua Menu (Galaxy_MenuV7_1.lua) (Explorer):::Galaxy_MenuV7_1.lua
+Auttaja Lua Menu (Auttaja.lua) (Explorer):::Auttaja.lua
+Bee Lua Menu (BEE.lua) (Explorer):::BEE.lua
+Bartow Lua Menu (BartowMenu.lua) (Explorer):::BartowMenu.lua
+Bitizy Lua Menu (Bitizy.lua) (Explorer):::Bitizy.lua
+Derp Lua Menu (Derp.lua) (Explorer):::Derp.lua
+EC Lua Menu (EC.lua) (Explorer):::EC.lua
+Eulen Lua Menu (Eulen.lua) (Explorer):::Eulen.lua
+Eulen 1.0 Lua Menu (Eulen1.0.lua) (Explorer):::Eulen1.0.lua
+FendinX Lua Menu (FendinX.lua) (Explorer):::FendinX.lua
+Finn Is A Skid Lua Menu (FinnIsASkid.lua) (Explorer):::FinnIsASkid.lua
+Ham Deob Lua Menu (HamDeob.lua) (Explorer):::HamDeob.lua
+Hoax Lua Menu (Hoax.lua) (Explorer):::Hoax.lua
+Hoax 2 Lua Menu (Hoax2.lua) (Explorer):::Hoax2.lua
+LeX Lua Menu (LeX.lua) (Explorer):::LeX.lua
+Leaker 2.1 Lua Menu (Leaker2.1.lua) (Explorer):::Leaker2.1.lua
+Lynx 101 Lua Menu (Lynx101.lua) (Explorer):::Lynx101.lua
+Lynx 101_1 Lua Menu (Lynx101_1.lua) (Explorer):::Lynx101_1.lua
+Lynx 8v1 Lua Menu (Lynx8v1.lua) (Explorer):::Lynx8v1.lua
+Lynx R9 Lua Menu (LynxR9.lua) (Explorer):::LynxR9.lua
+Lynx 8v1 Lua Menu (Lynx8v1.lua) (Explorer):::Lynx8v1.lua
+Lynx R9 Lua Menu (LynxR9.lua) (Explorer):::LynxR9.lua
+Melon 2.0 Lua Menu (MELON2.0.lua) (Explorer):::MELON2.0.lua
+Maestro V2.1 Lua Menu (MaestroV2.1.lua) (Explorer):::MaestroV2.1.lua
+New Lynx Lua Menu (NewLynx.lua) (Explorer):::NewLynx.lua
+OMWJ 12121 Lua Menu (OMWJ_12121.lua) (Explorer):::OMWJ_12121.lua
+Oblivius V2 Lua Menu (ObliviusV2.lua) (Explorer):::ObliviusV2.lua
+Osquerna Lua Menu (Osquerna.lua) (Explorer):::Osquerna.lua
+ShadowX Lua Menu (Shadowx.lua) (Explorer):::Shadowx.lua
+Tito Modz Lua Menu (TITOModz.lua) (Explorer):::TITOModz.lua
+Tito Modz 2.0 Lua Menu (TITOModz2.0.lua) (Explorer):::TITOModz2.0.lua
+Tito Modz 9.0 Lua Menu (TITOModz9.0.lua) (Explorer):::TITOModz9.0.lua
+Tiago Hoax Lua Menu (TiagoHoax.lua) (Explorer):::TiagoHoax.lua
+Tumx Lua Menu (Tumx.lua) (Explorer):::Tumx.lua
+Aries Lua Menu (aries.lua) (Explorer):::aries.lua
+Badwolf 1 Lua Menu (badwolf1.lua) (Explorer):::badwolf1.lua
+Bitizy 2.0 Lua Menu (bitizy.2.0.lua) (Explorer):::bitizy.2.0.lua
+Biznes Lua Menu (biznes.lua) (Explorer):::biznes.lua
+Brutan 5 Lua Menu (brutan5.lua) (Explorer):::brutan5.lua
+Brutanboyz Lua Menu (brutanboyz.lua) (Explorer):::brutanboyz.lua
+Brutan Premium Lua Menu (brutanpremium.lua) (Explorer):::brutanpremium.lua
+Brutan V6 Lua Menu (brutanv6.lua) (Explorer):::brutanv6.lua
+Brutan V7.1 Lua Menu (brutanv7.1.lua) (Explorer):::brutanv7.1.lua
+Brutan V7 Lua Menu (brutanv7.lua) (Explorer):::brutanv7.lua
+Brutan V8 Lua Menu (brutanv8.lua) (Explorer):::brutanv8.lua
+Chocoablanc Lua Menu (chocolablanc.lua) (Explorer):::chocolablanc.lua
+Chocolatnoir Lua Menu (chocolatnoir.lua) (Explorer):::chocolatnoir.lua
+Cience Lua Menu (cience.lua) (Explorer):::cience.lua
+Dopamine Lua Menu (dopamine.lua) (Explorer):::dopamine.lua
+Ham Lua Menu (ham.lua) (Explorer):::ham.lua
+Monster Menu Lua Menu (monstermenu.lua) (Explorer):::monstermenu.lua
+Tiago Lua Menu (tiago.lua) (Explorer):::tiago.lua
+Skidmenu Lua Menu (skidmenu.lua) (Explorer):::skidmenu.lua
+Tiagomenu V3 Lua Menu (tiagomenuv3.lua) (Explorer):::tiagomenuv3.lua
+RedMenu Lua Menu (redmenu.lua) (Explorer):::redmenu.lua
+Skidmenu Lua Menu (skidmenu.lua) (Explorer):::skidmenu.lua
+Tiagomenu V3 Lua Menu (tiagomenuv3.lua) (Explorer):::tiagomenuv3.lua
+RedMenu Lua Menu (redmenu.lua) (Explorer):::redmenu.lua
+Generic Bypass (sensy.bat) (Explorer):::sensy.bat
+Generic Bypass (NEM_DEUS_PEGA.bat) (Explorer):::NEM_DEUS_PEGA.bat
+Generic Bypass (bek.bat) (Explorer):::bek.bat
+Generic Bypass (Bypass_Ghost_Cleaner.bat) (Explorer):::Bypass_Ghost_Cleaner.bat
+Generic Bypass (senhas.bat) (Explorer):::senhas.bat
+Generic Bypass (a8a953c01e2d3139.bat) (Explorer):::a8a953c01e2d3139.bat
+Generic Bypass (Win.zip.bat) (Explorer):::Win.zip.bat
+Generic Bypass (dollynscott.bat) (Explorer):::dollynscott.bat
+Generic Bypass (ghost.bat_1.bat) (Explorer):::ghost.bat_1.bat
+Generic Bypass (SpacialoBACKUP.bat) (Explorer):::SpacialoBACKUP.bat
+Generic Bypass (ghost.bat_1.bat) (Explorer):::ghost.bat_1.bat
+Generic Bypass (SpacialoBACKUP.bat) (Explorer):::SpacialoBACKUP.bat
+Generic Bypass (SconzaFps.bat) (Explorer):::SconzaFps.bat
+Suspicious RPF (advanced drive by - by gambohub.rpf) (Explorer):::advanced drive by - by gambohub.rpf
+Suspicious RPF (Super Jump by Gambohub.rpf) (Explorer):::Super Jump by Gambohub.rpf
+Suspicious RPF (Fast Run 1x by GamboHub.rpf) (Explorer):::Fast Run 1x by GamboHub.rpf
+Suspicious RPF (Fast Run 2x by GamboHub.rpf) (Explorer):::Fast Run 2x by GamboHub.rpf
+Suspicious RPF (Fast Run 3x by GamboHub.rpf) (Explorer):::Fast Run 3x by GamboHub.rpf
+Suspicious RPF (quickenter.rpf) (Explorer):::quickenter.rpf
+Suspicious RPF (Fast Run 3x by GamboHub.rpf) (Explorer):::Fast Run 3x by GamboHub.rpf
+Suspicious RPF (quickenter.rpf) (Explorer):::quickenter.rpf
+Suspicious RPF (municao_infinita.rpf) (Explorer):::municao_infinita.rpf
+Suspicious RPF (1_tiro_by_cz.rpf.rpf) (Explorer):::1_tiro_by_cz.rpf
+Suspicious RPF (stamina-DDW.rpf) (Explorer):::stamina-DDW.rpf
+Suspicious RPF (norecoil-DDW.rpf) (Explorer):::norecoil-DDW.rpf
+Suspicious RPF (fastladder-DDW.rpf) (Explorer):::fastladder-DDW.rpf
+Suspicious RPF (FAST_STRAFE_BY_OSTEN_1.rpf) (Explorer):::FAST_STRAFE_BY_OSTEN_1.rpf
+Suspicious RPF (FAST_STRAFE.rar) (Explorer):::FAST_STRAFE.rar
+Suspicious RPF (DopeAmbulance.rpf) (Explorer):::DopeAmbulance.rpf
+Suspicious RPF (DopeTaxi.rpf) (Explorer):::DopeTaxi.rpf
+Suspicious RPF (DopeBmx_.rpf) (Explorer):::DopeBmx_.rpf
+Suspicious RPF (maxrange.rar) (Explorer):::maxrange.rar
+Suspicious RPF (maxrange.rar) (Explorer):::maxrange.rar
+Suspicious RPF (WeaponVehicles.rpf) (Explorer):::WeaponVehicles.rpf
+Suspicious RPF (damageboost-10.0X-DDW.rpf) (Explorer):::damageboost-10.0X-DDW.rpf
+Suspicious RPF (damageboost-1.5X-DDW.rpf) (Explorer):::damageboost-1.5X-DDW.rpf
+Suspicious RPF (Versao_Nova_Citizen_1_tiro_by_frz.rpf) (Explorer):::Versao_Nova_Citizen_1_tiro_by_frz.rpf
+Suspicious RPF (NO_RECOIL_byitalo22.rpf) (Explorer):::NO_RECOIL_byitalo22.rpf
+Suspicious RPF (ZC-softAim.rpf) (Explorer):::ZC-softAim.rpf
+Suspicious RPF (youngtheuz_skills.rpf) (Explorer):::youngtheuz_skills.rpf
+Suspicious RPF (Remove_Roll.rpf) (Explorer):::Remove_Roll.rpf
+Suspicious RPF (varartirobybruxo.rpf) (Explorer):::varartirobybruxo.rpf
+Suspicious RPF (Varartirobyfrz.rpf) (Explorer):::Varartirobyfrz.rpf
+Suspicious RPF (CR-fastRun.rpf) (Explorer):::CR-fastRun.rpf
+Better_Headlight:::Better_Headlight.rpf
+mindselling dc bot:::1191564974359838791
+eulen seite 1 monath eulen:::https://eulencheats.com/fivem-maintenance/
+susano.re:::https://susano.re/dashboard
+bypass free 50%:::detectives_export
+bigger hitbox:::bigger hitbox
+bigger hitbox:::bigger hitbox
+420 spoofer name:::420_perm
+modifiere (bigger hitbox):::x64a.rpf
+Free cheat .json data found :::\config\config.json
+{USBDeview.dll}:::USBDeview.exe
+hwid name :::hwid.exe
+Skript.gg opened:::USBDeview.exe
+Skript.gg opened:::USBDeview.exe
+Skript.gg opened:::USBDeview.exe
+Cutiehook Config in PC:::loader.data
+Cutiehook Config in PC:::loader.data
+Cutiehook Config in PC:::loader.data
+Eulen RAR in PC [password_is_eulen.rar]:::password_is_eulen.rar
+Eulen RAR in PC [password_is_eulen.rar]:::password_is_eulen.rar
+Eulen RAR in PC [password_is_eulen.rar]:::password_is_eulen.rar
+Eulen RAR in PC [password_is_eulen.rar]:::password_is_eulen.rar
+Eulen RAR in PC [password_is_eulen.rar]:::password_is_eulen.rar
+Eulen RAR in PC [password_is_eulen.rar]:::password_is_eulen.rar
+Gosth File Detect:::abc.abc
+Gosth File Detect:::abc.abc
+Gosth File Detect:::abc.abc
+Monster EXE in PC [loader.vmp.exe]:::loader.vmp.exe
+Monster EXE in PC [loader.vmp.exe]:::loader.vmp.exe
+Monster EXE in PC [loader.vmp.exe]:::loader.vmp.exe
+Monster RAR in PC [senha_monster.rar]:::senha_monster.rar
+Monster RAR in PC [senha_monster.rar]:::senha_monster.rar
+Monster RAR in PC [senha_monster.rar]:::senha_monster.rar
+Project Loader Config Detected:::p5m_free.ini
+Project Loader Config Detected:::p5m_free.ini
+Project Loader Config Detected:::p5m_free.ini
+RedEngine Settings:::settings.cock
+RedEngine Settings:::settings.cock
+RedEngine Settings:::settings.cock
+Red Engine ZIP in PC [Public.zip]:::public.zip
+Red Engine ZIP in PC [Public.zip]:::public.zip
+Red Engine ZIP in PC [Public.zip]:::public.zip
+Skript Archive Login in PC [debug_logs]:::debug_logs
+Skript Archive Login in PC [debug_logs]:::debug_logs
+Skript Archive Login in PC [debug_logs]:::debug_logs
+Suspicious Modified RPF in PC [quickenter.rpf]:::quickenter.rpf
+Suspicious Modified RPF in PC [quickenter.rpf]:::quickenter.rpf
+Suspicious Modified RPF in PC [quickenter.rpf]:::quickenter.rpf
+Suspicious Modified RPF in PC [municao_infinita.rpf]:::municao_infinita.rpf
+Suspicious Modified RPF in PC [municao_infinita.rpf]:::municao_infinita.rpf
+Suspicious Modified RPF in PC [municao_infinita.rpf]:::municao_infinita.rpf
+Suspicious Modified RPF in PC [1_tiro_by_cz.rpf]:::1_tiro_by_cz.rpf
+Suspicious Modified RPF in PC [1_tiro_by_cz.rpf]:::1_tiro_by_cz.rpf
+Suspicious Modified RPF in PC [1_tiro_by_cz.rpf]:::1_tiro_by_cz.rpf
+Suspicious Modified RPF in PC [stamina-DDW.rpf]:::stamina-DDW.rpf
+Suspicious Modified RPF in PC [stamina-DDW.rpf]:::stamina-DDW.rpf
+Suspicious Modified RPF in PC [stamina-DDW.rpf]:::stamina-DDW.rpf
+Suspicious Modified RPF in PC [norecoil-DDW.rpf]:::norecoil-DDW.rpf
+Suspicious Modified RPF in PC [norecoil-DDW.rpf]:::norecoil-DDW.rpf
+Suspicious Modified RPF in PC [norecoil-DDW.rpf]:::norecoil-DDW.rpf
+Suspicious Modified RPF in PC [fastladder-DDW.rpf]:::fastladder-DDW.rpf
+Suspicious Modified RPF in PC [fastladder-DDW.rpf]:::fastladder-DDW.rpf
+Suspicious Modified RPF in PC [fastladder-DDW.rpf]:::fastladder-DDW.rpf
+Suspicious Modified RPF in PC [FAST_STRAFE_BY_OSTEN_1.rpf]:::FAST_STRAFE_BY_OSTEN_1.rpf
+Suspicious Modified RPF in PC [FAST_STRAFE_BY_OSTEN_1.rpf]:::FAST_STRAFE_BY_OSTEN_1.rpf
+Suspicious Modified RPF in PC [FAST_STRAFE_BY_OSTEN_1.rpf]:::FAST_STRAFE_BY_OSTEN_1.rpf
+Suspicious Modified RPF in PC [FAST_STRAFE_BY_OSTEN_1.rar]:::FAST_STRAFE_BY_OSTEN_1.rar
+Suspicious Modified RPF in PC [FAST_STRAFE_BY_OSTEN_1.rar]:::FAST_STRAFE.rar
+Suspicious Modified RPF in PC [FAST_STRAFE_BY_OSTEN_1.rar]:::FAST_STRAFE.rar
+Suspicious Modified RPF in PC [DopeAmbulance.rpf]:::DopeAmbulance.rpf
+Suspicious Modified RPF in PC [DopeAmbulance.rpf]:::DopeAmbulance.rpf
+Suspicious Modified RPF in PC [DopeAmbulance.rpf]:::DopeAmbulance.rpf
+Suspicious Modified RPF in PC [DopeTaxi.rpf]:::DopeTaxi.rpf
+Suspicious Modified RPF in PC [DopeTaxi.rpf]:::DopeTaxi.rpf
+Suspicious Modified RPF in PC [DopeTaxi.rpf]:::DopeTaxi.rpf
+Suspicious Modified RPF in PC [DopeBmx_.rpf]:::DopeBmx_.rpf
+Suspicious Modified RPF in PC [DopeBmx_.rpf]:::DopeBmx_.rpf
+Suspicious Modified RPF in PC [DopeBmx_.rpf]:::DopeBmx_.rpf
+Suspicious Modified RPF in PC [maxrange.rar]:::maxrange.rar
+Suspicious Modified RPF in PC [maxrange.rar]:::maxrange.rar
+Suspicious Modified RPF in PC [maxrange.rar]:::maxrange.rar
+Suspicious Modified RPF in PC [rage.rpf]:::rage.rpf	
+Suspicious Modified RPF in PC [rage.rpf]:::rage.rpf	
+Suspicious Modified RPF in PC [rage.rpf]:::rage.rpf	
+Suspicious Modified RPF in PC [WeaponVehicles.rpf]:::WeaponVehicles.rpf
+Suspicious Modified RPF in PC [WeaponVehicles.rpf]:::WeaponVehicles.rpf
+Suspicious Modified RPF in PC [WeaponVehicles.rpf]:::WeaponVehicles.rpf
+Suspicious Modified RPF in PC [quickEnter-DDW.rpf]:::quickEnter-DDW.rpf
+Suspicious Modified RPF in PC [quickEnter-DDW.rpf]:::quickEnter-DDW.rpf
+Suspicious Modified RPF in PC [quickEnter-DDW.rpf]:::quickEnter-DDW.rpf
+Suspicious Modified RPF in PC [HardAmmo-DDW.rpf]:::HardAmmo-DDW.rpf
+Suspicious Modified RPF in PC [HardAmmo-DDW.rpf]:::HardAmmo-DDW.rpf
+Suspicious Modified RPF in PC [HardAmmo-DDW.rpf]:::HardAmmo-DDW.rpf
+Suspicious Modified RPF in PC [damageboost-10.0X-DDW.rpf]:::damageboost-10.0X-DDW.rpf
+Suspicious Modified RPF in PC [damageboost-10.0X-DDW.rpf]:::damageboost-10.0X-DDW.rpf
+Suspicious Modified RPF in PC [damageboost-10.0X-DDW.rpf]:::damageboost-10.0X-DDW.rpf
+Suspicious Modified RPF in PC [damageboost-1.5X-DDW.rpf]:::damageboost-1.5X-DDW.rpf
+Suspicious Modified RPF in PC [damageboost-1.5X-DDW.rpf]:::damageboost-1.5X-DDW.rpf
+Suspicious Modified RPF in PC [damageboost-1.5X-DDW.rpf]:::damageboost-1.5X-DDW.rpf
+Suspicious Modified RPF in PC [Versao_Nova_Citizen_1_tiro_by_frz.rpf]:::Versao_Nova_Citizen_1_tiro_by_frz.rpf
+Suspicious Modified RPF in PC [Versao_Nova_Citizen_1_tiro_by_frz.rpf]:::Versao_Nova_Citizen_1_tiro_by_frz.rpf
+Suspicious Modified RPF in PC [Versao_Nova_Citizen_1_tiro_by_frz.rpf]:::Versao_Nova_Citizen_1_tiro_by_frz.rpf
+Suspicious Modified RPF in PC [NO_RECOIL_byitalo22.rpf]:::NO_RECOIL_byitalo22.rpf
+Suspicious Modified RPF in PC [NO_RECOIL_byitalo22.rpf]:::NO_RECOIL_byitalo22.rpf
+Suspicious Modified RPF in PC [NO_RECOIL_byitalo22.rpf]:::NO_RECOIL_byitalo22.rpf
+Suspicious Modified RPF in PC [ZC-softAim.rpf]:::ZC-softAim.rpf
+Suspicious Modified RPF in PC [ZC-softAim.rpf]:::ZC-softAim.rpf
+Suspicious Modified RPF in PC [ZC-softAim.rpf]:::ZC-softAim.rpf
+Suspicious Modified RPF in PC [youngtheuz_skills.rpf]:::youngtheuz_skills.rpf
+Suspicious Modified RPF in PC [youngtheuz_skills.rpf]:::youngtheuz_skills.rpf
+Suspicious Modified RPF in PC [youngtheuz_skills.rpf]:::youngtheuz_skills.rpf
+Suspicious Modified RPF in PC [Remove_Roll.rpf]:::Remove_Roll.rpf
+Suspicious Modified RPF in PC [Remove_Roll.rpf]:::Remove_Roll.rpf
+Suspicious Modified RPF in PC [Remove_Roll.rpf]:::Remove_Roll.rpf
+Suspicious Modified RPF in PC [varartirobybruxo.rpf]:::varartirobybruxo.rpf
+Suspicious Modified RPF in PC [Varartirobyfrz.rpf]:::Varartirobyfrz.rpf
+Suspicious Modified RPF in PC [CR-fastRun.rpf]:::CR-fastRun.rpf
+Suspicious Modified RPF in PC [infinitestaminafastreload.rpf]:::infinitestaminafastreload.rpf
+Suspicious Modified RPF in PC [IR.rpf]:::IR.rpf
+Suspicious Modified RPF in PC [ZC-infiniteAmmo.rpf]:::ZC-infiniteAmmo.rpf
+Suspicious Modified RPF in PC [ZC-weaponModifier.rpf]:::ZC-weaponModifier.rpf
+Suspicious Modified RPF in PC [ZC-bulletPenetration.rpf]:::ZC-bulletPenetration.rpf
+Suspicious Modified RPF in PC [ZC-increasedRange.rpf]:::ZC-increasedRange.rpf
+Suspicious Modified RPF in PC [ZC-damageBoost_1.5X.rpf]:::ZC-damageBoost_1.5X.rpf
+Suspicious Modified RPF in PC [ZC-damageBoost_10X.rpf]:::ZC-damageBoost_10X.rpf
+Suspicious Modified RPF in PC [handlingModifier.rpf]:::handlingModifier.rpf
+Suspicious Modified RPF in PC [ZC-stamina.rpf]:::ZC-stamina.rpf
+Suspicious Modified RPF in PC [handling.rpf]:::handling.rpf
+Suspicious Modified RPF in PC [BP.rpf]:::BP.rpf
+Suspicious Modified RPF in PC [add_weapon_pistol.50.rpf]:::add_weapon_pistol.50.rpf
+Suspicious Modified META in PC [pedaccuracy.meta]:::pedaccuracy.meta
+Possivel ImGui Found:::imgui.ini
+Disk A Detectado:::file:///A
+Disk F Detectado:::file:///F
+Disk G Detectado:::file:///G
+Disk H Detectado:::file:///H
+Disk I Detectado:::file:///I
+Disk J Detectado:::file:///J
+Disk K Detectado:::file:///K
+Disk L Detectado:::file:///L
+Disk M Detectado:::file:///M
+Disk N Detectado:::file:///N
+Disk O Detectado:::file:///O
+Disk P Detectado:::file:///P
+Disk Q Detectado:::file:///Q
+Disk R Detectado:::file:///R
+Disk S Detectado:::file:///S
+Disk T Detectado:::file:///T
+Disk U Detectado:::file:///U
+Disk V Detectado:::file:///V
+Disk W Detectado:::file:///W
+Disk X Detectado:::file:///X
+Disk X Detectado:::file:///X
+Disk Y Detectado:::file:///Y
+Disk Z Detectado:::file:///Z
+No Recoil Zip :::No_Recoil_by_gsff.zip
+xhair:::xhair.fx
+AIFOLDER (NEW):::\citizen\common\data\ai
+HIDER:::visualsettings.bat
+HXHider:::GFSDK_TXAA.win64.bat
+d3d10.dll found => Check Plugins folder FiveM:::d3d10.dll
+Mod Menu Fivem.exe:::Mod Menu Fivem.exe
+Eulen RAR [password_is_eulen.rar]:::password_is_eulen.rar
+{explorer.exe} Gosth File Detect:::abc.abc
+{explorer.exe} RedEngine Settings:::settings.cock
+{explorer.exe} Red Engine ZIP [Public.zip]:::public.zip
+{explorer.exe} [pedaccuracy.meta]:::pedaccuracy.meta
+{explorer.exe} RedEngine Settings:::settings.cock
+{explorer.exe} Red Engine ZIP [Public.zip]:::public.zip
+{explorer.exe} [pedaccuracy.meta]:::pedaccuracy.meta
+{explorer.exe} xhair:::xhair.fx
+{explorer.exe} AIFOLDER (NEW):::\citizen\common\data\ai
+{explorer.exe} HIDER:::visualsettings.bat
+{explorer.exe} HXHider:::GFSDK_TXAA.win64.bat
+{explorer.exe} GSFF-SCHPOOFER.exe :::GSFF-SCHPOOFER.exe
+{explorer.exe} GSFF-SCHPOOFER.exe :::GSFF-SCHPOOFER.exe
+hx loader::: https://hxcheats.com/usercp/loader.exe
+eulen new manchmal:::loader_prod
+softaim:::softaim
+softaim:::softaim_by_GSFF
+softaim:::softaim_by_
+darkside dc:::1217529762554183750
+cobra loader free:::Cobra Loader
+Suspicious Modified RPF in PC RAGDOLL_JACE ai :::RAGDOLL_JACE.rpf
+see team:::sounds.exe
+skrippt  name usb:::USBDeview
+Skript.gg downloaded:::usbdeview-x64.zip
+softaim :::softaim_by
+softaim :::softaim
+redengin:::C:\redENGINE
+tzx name:::svhost
+Aimbot DLL Client [Downloaded]:::Aimbot.dll
+Alien Menu Lua [Downloaded]:::Alien_Menu.lua
+Alokas Menu Lua [Downloaded]:::Alokas666.lua
+Extrude Menu Lua [Downloaded]:::extro.lua
+Fallout Menu Lua [Downloaded]:::Fallout.lua
+Alokas Menu Lua [Downloaded]:::Alokas666.lua
+Extrude Menu Lua [Downloaded]:::extro.lua
+Fallout Menu Lua [Downloaded]:::Fallout.lua
+Fallout Menu Lua [Downloaded]:::falloutmenu.lua
+Galaxy Menu Lua [Downloaded]:::Galaxy_MenuV7_1.lua
+GGzera Menu Lua [Downloaded]:::gg_menu.lua
+GHX Menu Lua [Downloaded]:::ghx_menu.lua
+Suspicious download of Modified RPF[ai.zip]:::ai.zip
+ai folder:::FiveM\FiveM.app\citizen\common\data\ai
+susano name 20%:::parrot.exe
+redengin dump:::C:\redENGINE
+hx-diagnostic.exe [Explorer]:::hx-diagnostic.exe
+Probably ButterSpoofer Detected [updated.exe] [Explorer]:::updated.exe
+Probably Keyser Softwares Detected [updated_8fx2.exe] [Explorer]:::updated_8fx2.exe
+Probably Ventiq Detected [Custom.exe] [Explorer]:::Custom.exe
+Probably Privat Cheat Detected [edge_proxy.exe] [Explorer]:::edge_proxy.exe
+Probably Skript Detected [USBDeview.exe] [Explorer]:::USBDeview.exe
+Probably Skript Detected [USBDeview.dll] [Explorer]:::USBDeview.dll
+Probably Keyser Softwares Detected [loader.exe] [Explorer]:::loader.exe
+Probably Keyser Softwares Cleaner Detected [keyser-cleaner.exe] [Explorer]:::keyser-cleaner.exe
+Probably TZ Stable Detected [firefox.exe] [Explorer]:::firefox.exe
+Probably TZ Testing Detected [firefox_beta.exe] [Explorer]:::firefox_beta.exe
+Probably TZX Detected [taskthow.exe] [Explorer]:::taskthow.exe
+Probably HX Cheats Detected [loader.exe] [Explorer]:::loader.exe
+Probably Haze Temp Spoofer Detected [Haze.exe] [Explorer]:::Haze.exe
+Eclipse Menu Detected [eclipse.lua] [Explorer]:::eclipse.lua
+Probably Keyser Softwares Detected [zpnffkopybdp9.dll] [Explorer]:::zpnffkopybdp9.dll
+Probably RedEngine Detected [settings.cock] [Explorer]:::settings.cock
+Probably Macho Detected [5MSK0.exe] [Explorer]:::5MSK0.exe
+Probably HX Cheats Detected [hwid_get.exe] [Explorer]:::hwid_get.exe
+Probably Keyser Softwares Detected [loader.exe] [Explorer]:::loader.exe
